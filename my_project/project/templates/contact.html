@@ -1,0 +1,23 @@
+<h1>Contact</h1>
+
+{% if success %}
+<p style="color:green;">Obrigada! O nia mensajen haruka tiha ona!</p>
+{% endif %}
+
+<form method="POST">
+  {% csrf_token %}
+  <label>Naran:</label><br>
+  <input type="text" name="name" required><br><br>
+
+  <label>Numeru Telefone:</label><br>
+  <input type="text" name="phone" required><br><br>
+
+  <label>Mensajen:</label><br>
+  <textarea name="message" required></textarea><br><br>
+
+  <button type="submit">Haruka</button>
+</form>
+
+<br>
+<p>Email: 25025daniliacortereal@gmail.com</p>
+<a href="/">Fila Ba Baranda</a>
